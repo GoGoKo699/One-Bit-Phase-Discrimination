@@ -6,6 +6,10 @@ Alice pairs nested binary strings k steps apart and measures their exchange symm
 
 The test assumes equal priors, calibrated local phase axes, and collective operations within each laboratory. Its communication limit applies after phase encoding.
 
+## Which pairs set the phase resolution?
+
+With unequal known coherences, order the pairs from cleanest to noisiest. A sensitivity gain of order $`k`$ is available precisely up to constants when about $`k^2`$ pairs each have coherence loss at most order $`1/k`$. The best qualifying subset suffices with a single message bit. [Proof and example](science/unequal-coherence.md)
+
 ## Read the argument
 
 - [The two hypotheses and an exact one-bit formula](science/model.md)
