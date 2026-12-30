@@ -51,3 +51,9 @@ Nine steps connect the shared state to an exact decision problem. The remaining 
 | M30 | [What does one bit buy?](../science/proof.md) | Recover the uniform discrimination scale and the exact π case. | M29 |
 
 [Overview](../README.md) · [Bibliography](../references/RELATED_WORK.md) · [Worked check](../verification/check.py)
+
+## Which pairs set the phase resolution?
+
+Give 64 of 4096 pairs perfect coherence and the rest coherence one half. Calculate the best prefix, then replace every coherence by the mean. Locate the inequality that forbids the second calculation as a converse.
+
+[Work through the argument](../science/unequal-coherence.md) · [Check a finite case](../verification/check_unequal_coherence.py)
