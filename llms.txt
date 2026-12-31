@@ -18,3 +18,8 @@ Reproduction instructions — verification/README.md
 [Result, assumptions and limitations](science/unequal-coherence.md) · [Worked question](learning/README.md) · [Finite check](verification/check_unequal_coherence.py)
 
 Give 64 of 4096 pairs perfect coherence and the rest coherence one half. Calculate the best prefix, then replace every coherence by the mean. Locate the inequality that forbids the second calculation as a converse.
+
+## The exact crossover from charge matching
+
+- [Argument and assumptions](science/critical-transport.md) — At phase separation a/√n and coherence exp(−b/√n), a Gaussian transport problem gives the exact limiting one-bit advantage. Reserving just one of the supplied pairs turns a general assignment into a physical exchange measurement.
+- [Finite example](verification/check_critical_transport.py) — Finite matching and readout only. Exponential synthesis and convergence to the continuum optimum are separate issues. The finite lower formula assumes nonnegative separation theta.
