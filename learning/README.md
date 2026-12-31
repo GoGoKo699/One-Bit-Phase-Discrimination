@@ -57,3 +57,9 @@ Nine steps connect the shared state to an exact decision problem. The remaining 
 Give 64 of 4096 pairs perfect coherence and the rest coherence one half. Calculate the best prefix, then replace every coherence by the mean. Locate the inequality that forbids the second calculation as a converse.
 
 [Work through the argument](../science/unequal-coherence.md) · [Check a finite case](../verification/check_unequal_coherence.py)
+
+## The exact crossover from charge matching
+
+Take four distributed pairs. Why can a label carried by a single pair realize the exchange symmetry of a transport plan? Compare an unrestricted assignment with a nested one.
+
+[Starting result](../science/model.md) · [Solution](../science/critical-transport.md) · [Finite example](../verification/check_critical_transport.py)

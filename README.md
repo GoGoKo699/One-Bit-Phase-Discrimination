@@ -28,6 +28,12 @@ python3 verification/check.py
 
 At phase π and coherence 0.8 both branches together give success 0.9 for each tested size. This checks the decision normalization. The uniform small-angle bounds are analytical.
 
+## The exact crossover from charge matching
+
+At phase separation a/√n and coherence exp(−b/√n), a Gaussian transport problem gives the exact limiting one-bit advantage. Reserving just one of the supplied pairs turns a general assignment into a physical exchange measurement.
+
+[Proof and scope](science/critical-transport.md) · [Reproduce the calculation](verification/README.md#critical-transport)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

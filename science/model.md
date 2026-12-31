@@ -23,3 +23,7 @@ Set A=2M−I, an arbitrary Hermitian contraction, and Δ=L_θ−L_0. Bob's two b
 The bit chooses which sign of the same observable is favorable. Without the bit Bob's marginal is maximally mixed in both cases. Counting only one of the two blocks would lose half the advantage.
 
 [Continue to the proof](proof.md) · [Related work](../references/RELATED_WORK.md) · [Overview](../README.md)
+
+## The exact crossover from charge matching
+
+At phase separation a/√n and coherence exp(−b/√n), a Gaussian transport problem gives the exact limiting one-bit advantage. Reserving just one of the supplied pairs turns a general assignment into a physical exchange measurement. See the [derivation and assumptions](critical-transport.md).
